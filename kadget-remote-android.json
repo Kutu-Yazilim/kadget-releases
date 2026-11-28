@@ -1,10 +1,10 @@
 {
-  "version": "1.13.1",
-  "build": 16,
-  "url": "https://github.com/Kutu-Yazilim/kadget-releases/releases/download/remote-v1.13.1/KadgetRemote-1.13.1.apk",
-  "sha256": "c76358dd439eb914b4338844393b6d206c9aed5dc4e97513c0a06dd2496817fe",
-  "size": 122866369,
-  "releaseNotesUrl": "https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/remote-v1.13.1",
-  "notes": "Kadget Remote for Android: control your Mac running Kadget from your phone.\n\nInstall: download the APK on the phone and allow installing from this source. Then, on the Mac, open Kadget › Tools › Kadget Remote, turn it on and scan the code.\n\n## What's new (works with Kadget 3.14.0 on the Mac)\n\n- **A smooth trackpad.** The Mac's pointer now follows your finger every frame. It used to update once per network round trip, which felt like about 15 fps. Clicks, drags and swipes still land exactly where the pointer was.\n- **Trackpad as its own page.** Open it from Home, or pin it in Customize › Pages: the whole screen is the trackpad, with the gestures listed under it. It's separate from the dock, and no screen sharing starts.\n\nVersion 1.13.1 (build 16) · SHA-256: `c76358dd439eb914b4338844393b6d206c9aed5dc4e97513c0a06dd2496817fe`\n",
-  "published": "2026-11-27T14:33:53Z"
+  "version": "1.13.2",
+  "build": 17,
+  "url": "https://github.com/Kutu-Yazilim/kadget-releases/releases/download/remote-v1.13.2/KadgetRemote-1.13.2.apk",
+  "sha256": "ac9202008a3ffcf2d6ce83c5923200383c1e2b85c9184d9f01b9f33961104c7f",
+  "size": 122683925,
+  "releaseNotesUrl": "https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/remote-v1.13.2",
+  "notes": "Kadget Remote for Android — control your Mac running Kadget from your phone over Tailscale.\n\nInstall: download the APK on the phone and allow installing from this source. Then on the Mac open Kadget › Tools › Kadget Remote, turn it on and scan the code.\n\n## Changes\n\n- feat(brand): neumorphic app icons for Kadget and Kadget Remote (3.15.2)\n\nVersion 1.13.2 (build 17) · SHA-256: `ac9202008a3ffcf2d6ce83c5923200383c1e2b85c9184d9f01b9f33961104c7f`\n",
+  "published": "2026-11-28T17:33:26Z"
 }
