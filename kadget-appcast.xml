@@ -6,6 +6,23 @@
     <description>Kadget for macOS: release feed for in-app updates.</description>
     <language>en</language>
     <item>
+      <title>Kadget 3.15.2</title>
+      <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.15.2</link>
+      <pubDate>Sat, 28 Nov 2026 17:31:18 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>3.15.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Kutu-Yazilim/kadget-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Changes
+
+- feat(brand): neumorphic app icons for Kadget and Kadget Remote (3.15.2)
+
+SHA-256: `e0079a67dc9bc012d997b022b1a5ddb3648161c02cfe826d94ae8fe512ac0560`
+
+]]></description>
+      <enclosure url="https://github.com/Kutu-Yazilim/kadget-releases/releases/download/v3.15.2/Kadget-3.15.2.dmg" length="61748974" type="application/octet-stream" sparkle:edSignature="Tclfi2tRcqX+EdlUi2/i2EVqZ7EUKkKIFaUSgrVyQJ+UGK3k0v1FwIWD4ojS6S6ySmNtDrALuqOoqId7PEKTCQ=="/>
+    </item>
+    <item>
       <title>Kadget 3.15.1</title>
       <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.15.1</link>
       <pubDate>Sat, 28 Nov 2026 13:22:04 +0000</pubDate>
