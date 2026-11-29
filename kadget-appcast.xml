@@ -6,6 +6,26 @@
     <description>Kadget for macOS: release feed for in-app updates.</description>
     <language>en</language>
     <item>
+      <title>Kadget 3.15.3</title>
+      <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.15.3</link>
+      <pubDate>Sun, 29 Nov 2026 16:26:42 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>3.15.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Kutu-Yazilim/kadget-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Changes
+
+- chore(release): Kadget 3.15.3+48
+- fix(camera): the camera starts and stops off the main thread
+- fix(notch): camera starting no longer freezes the notch UI
+- fix(camera): build and start the capture session entirely off main
+
+SHA-256: `c761912e451b9136c05ae15746f44b7c494ee359c497960ba8dec1f05181c946`
+
+]]></description>
+      <enclosure url="https://github.com/Kutu-Yazilim/kadget-releases/releases/download/v3.15.3/Kadget-3.15.3.dmg" length="61745702" type="application/octet-stream" sparkle:edSignature="0UtxO5hcXPt58pijrUieGbZvGnI/ZFa4kjXG2ky2bjkfVMdFhOTczHWK8NB5sA1ak7ZH8G/FYhgKzCQX/vjGCA=="/>
+    </item>
+    <item>
       <title>Kadget 3.15.2</title>
       <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.15.2</link>
       <pubDate>Sat, 28 Nov 2026 17:31:18 +0000</pubDate>
