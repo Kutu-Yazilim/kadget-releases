@@ -6,6 +6,28 @@
     <description>Kadget for macOS: release feed for in-app updates.</description>
     <language>en</language>
     <item>
+      <title>Kadget 3.16.0</title>
+      <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.16.0</link>
+      <pubDate>Sat, 05 Dec 2026 18:28:07 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>3.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Kutu-Yazilim/kadget-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Changes
+
+- chore(release): Kadget 3.16.0+49 — incident reports, Stage Manager-aware placements
+- fix(snap): drag snapping and the green button keep clear of Stage Manager's strip
+- fix(windows): placements keep clear of Stage Manager's strip
+- feat(panel): the finished run card offers an incident report
+- feat(agent): an agentReport command writes and opens the run's incident report
+- feat(memory): runs render as Markdown incident reports
+
+SHA-256: `a966ef68f1e22e2bec938bb4722cb8712e4a46be01f8c791652c8fab2a5fa1b8`
+
+]]></description>
+      <enclosure url="https://github.com/Kutu-Yazilim/kadget-releases/releases/download/v3.16.0/Kadget-3.16.0.dmg" length="61769079" type="application/octet-stream" sparkle:edSignature="YCbn+9Y0wVSHOVzu3i5iV4Vsjo3GfK845cm4G1qaZvdP76eXjv+8xkc5xyN8/HwRh9fHznvM48iAu1ElWuQODA=="/>
+    </item>
+    <item>
       <title>Kadget 3.15.3</title>
       <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.15.3</link>
       <pubDate>Sun, 29 Nov 2026 16:26:42 +0000</pubDate>
