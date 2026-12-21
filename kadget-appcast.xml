@@ -6,6 +6,27 @@
     <description>Kadget for macOS: release feed for in-app updates.</description>
     <language>en</language>
     <item>
+      <title>Kadget 4.0.0</title>
+      <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v4.0.0</link>
+      <pubDate>Mon, 21 Dec 2026 06:32:42 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Kutu-Yazilim/kadget-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Changes
+
+- chore(release): Kadget 4.0.0+51 and Kadget Remote 1.14.0+18
+- feat!: a Rust core for sensors, the disk map, usage, history and knowledge; T3 removed
+- feat(design): a shadcn-like look: flat surfaces, 1px borders, Inter, smaller radii
+- feat(windows): Windows runner with the notch, a tray icon and an Inno Setup installer
+- feat(site): an Astro website for Kadget: home, features, download, privacy
+
+SHA-256: `367f0ec7bc076b45be80beb5c943feb5d83cc15d0507c456ea8da9be44091790`
+
+]]></description>
+      <enclosure url="https://github.com/Kutu-Yazilim/kadget-releases/releases/download/v4.0.0/Kadget-4.0.0.dmg" length="64639365" type="application/octet-stream" sparkle:edSignature="DNJ62nZJ/yKMXsksW+lslJSnqcVWoEX9RuhFWhnNlCxKeCOK6/DQ08nDR2iDeF/47SmswuBqKLGFCR/gW8hOAA=="/>
+    </item>
+    <item>
       <title>Kadget 3.16.1</title>
       <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v3.16.1</link>
       <pubDate>Sun, 20 Dec 2026 18:35:05 +0000</pubDate>
