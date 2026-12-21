@@ -1,10 +1,10 @@
 {
-  "version": "1.13.2",
-  "build": 17,
-  "url": "https://github.com/Kutu-Yazilim/kadget-releases/releases/download/remote-v1.13.2/KadgetRemote-1.13.2.apk",
-  "sha256": "ac9202008a3ffcf2d6ce83c5923200383c1e2b85c9184d9f01b9f33961104c7f",
-  "size": 122683925,
-  "releaseNotesUrl": "https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/remote-v1.13.2",
-  "notes": "Kadget Remote for Android — control your Mac running Kadget from your phone over Tailscale.\n\nInstall: download the APK on the phone and allow installing from this source. Then on the Mac open Kadget › Tools › Kadget Remote, turn it on and scan the code.\n\n## Changes\n\n- feat(brand): neumorphic app icons for Kadget and Kadget Remote (3.15.2)\n\nVersion 1.13.2 (build 17) · SHA-256: `ac9202008a3ffcf2d6ce83c5923200383c1e2b85c9184d9f01b9f33961104c7f`\n",
-  "published": "2026-11-28T17:33:26Z"
+  "version": "1.14.0",
+  "build": 18,
+  "url": "https://github.com/Kutu-Yazilim/kadget-releases/releases/download/remote-v1.14.0/KadgetRemote-1.14.0.apk",
+  "sha256": "7d8786a30833c65d5594dcd5fef5a0012d63b8e35f7390954f3be48e2c15c7b5",
+  "size": 123257386,
+  "releaseNotesUrl": "https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/remote-v1.14.0",
+  "notes": "Kadget Remote for Android — control your Mac running Kadget from your phone over Tailscale.\n\nInstall: download the APK on the phone and allow installing from this source. Then on the Mac open Kadget › Tools › Kadget Remote, turn it on and scan the code.\n\n## Changes\n\n- chore(release): Kadget 4.0.0+51 and Kadget Remote 1.14.0+18\n- feat!: a Rust core for sensors, the disk map, usage, history and knowledge; T3 removed\n- feat(design): a shadcn-like look: flat surfaces, 1px borders, Inter, smaller radii\n\nVersion 1.14.0 (build 18) · SHA-256: `7d8786a30833c65d5594dcd5fef5a0012d63b8e35f7390954f3be48e2c15c7b5`\n",
+  "published": "2026-12-21T06:45:31Z"
 }
