@@ -6,6 +6,26 @@
     <description>Kadget for macOS: release feed for in-app updates.</description>
     <language>en</language>
     <item>
+      <title>Kadget 4.0.1</title>
+      <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v4.0.1</link>
+      <pubDate>Wed, 23 Dec 2026 14:38:53 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>4.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Kutu-Yazilim/kadget-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Changes
+
+- Fixed a crash when the Mac has no IPv4 network connection, for example when Wi-Fi drops or while switching networks
+- Signed with Developer ID and notarized by Apple again, so macOS opens it without a warning. Kadget Camera is included again
+
+**After updating from 3.16.1 or 4.0.0:** macOS may ask you once more for Kadget's permissions (Accessibility, Screen Recording, Full Disk Access), because the app's signature changed.
+
+SHA-256: `af29408ca88162e5854ee2cd5f278c2a6d31f9cf5334f1fb8ded8105489429f8`
+
+]]></description>
+      <enclosure url="https://github.com/Kutu-Yazilim/kadget-releases/releases/download/v4.0.1/Kadget-4.0.1.dmg" length="65683851" type="application/octet-stream" sparkle:edSignature="zJEG8TfU4YiaiZSWwinbVGMdQqc7WfJPuUORLxjm1twjIGVPbKuJH2xvV1VmIJmnnQw56JRGyI+Aaf2SmeULDQ=="/>
+    </item>
+    <item>
       <title>Kadget 4.0.0</title>
       <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v4.0.0</link>
       <pubDate>Mon, 21 Dec 2026 06:32:42 +0000</pubDate>
