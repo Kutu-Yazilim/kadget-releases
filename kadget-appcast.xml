@@ -6,6 +6,43 @@
     <description>Kadget for macOS: release feed for in-app updates.</description>
     <language>en</language>
     <item>
+      <title>Kadget 4.1.0</title>
+      <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v4.1.0</link>
+      <pubDate>Mon, 28 Dec 2026 13:53:31 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/Kutu-Yazilim/kadget-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Changes
+
+- chore(release): Kadget 4.1.0+53
+- fix(cleaner): review fixes for delete safety
+- fix(cleaner): keep the copy a running browser started from; size Downloads folders
+- feat(cleaner): Chromium code-sign copies, fewer Downloads rows, clear all missing worktree records
+- fix(cleaner): Trash rows honour linked roots and nested rows; Clean copy and widget test
+- fix(cleaner): localized reasons when a worktree action stops
+- feat(cleaner): worktree list, detail panel, filters and result sheet
+- test(cleaner): delete engine, outcomes, tiers and guard trees in fake homes
+- wip(cleaner): Clean UI for tiers, outcomes, details and the worktree line
+- wip(cleaner): safety guard, tiers, delete engine, catalogs and scanners
+- feat(cleaner): worktree engine with typed facts, levels and a safe removal path
+- docs: cleaner overhaul spec
+- docs(site): redeploys are manual, not triggered by a push
+- feat(site): container image and Dokploy provisioning for kadget.kutuyazilim.org
+- feat(knowledge): the knowledge pipeline, graph, Brief and assistant logic run in the Rust core
+- fix: restore knowledge files a sensor commit removed by mistake
+- fix(sensors): no IOHID temperature fallback on Macs without an SMC
+- test(sensors): one smoke test per macOS reader
+- fix(sensors): no IOReport subscription when the energy group has no channels
+- fix(core): clear the new clippy lints; skip the SMC test on Macs without one
+- fix(core): a panic in the core can't take the app down; CRLF-proof contract test
+
+SHA-256: `5c6cbe6c28daf0b1336478f5d1e779b87d7fe0e2d36750a1ab3d3f60c68e7985`
+
+]]></description>
+      <enclosure url="https://github.com/Kutu-Yazilim/kadget-releases/releases/download/v4.1.0/Kadget-4.1.0.dmg" length="68361198" type="application/octet-stream" sparkle:edSignature="8ajms07Lq755Nw+MvACJvNsxrXj6OOLF1o0LW9Ki6mPQqSZu0rVjlgSLO63JM2pSBrcspu9NS1T974CgA1YsDQ=="/>
+    </item>
+    <item>
       <title>Kadget 4.0.1</title>
       <link>https://github.com/Kutu-Yazilim/kadget-releases/releases/tag/v4.0.1</link>
       <pubDate>Wed, 23 Dec 2026 14:38:53 +0000</pubDate>
